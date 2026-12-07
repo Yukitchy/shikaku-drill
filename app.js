@@ -1,9 +1,10 @@
 /* 資格ドリル: 問題は questions.json、記録は localStorage（キー KEY）。
-   記録の形: {per:10, days:{日付:{試験id:{ids:[問題id], rv:[復習で出したid], ans:{問題id:選んだ番号}}}}, pool:{問題id:入った日付}} */
+   記録の形: {per:10, days:{日付:{試験id:{ids:[問題id], rv:[復習で出したid], ans:{問題id:選んだ番号}}}}, pool:{問題id:入った日付}, flag:{問題id:印を付けた日付}}
+   教科書は textbook.json（問題idごとに論点1項目。夜間のファクトチェックが書き換える。手順は FACTCHECK.md） */
 const KEY = 'shikaku-drill-v1';
 const EX = { guide: { en: 'GUIDE INTERPRETER' }, travel: { en: 'TRAVEL BUSINESS' } };
 const $m = document.getElementById('main');
-let BANK, Q = {}, S;
+let BANK, Q = {}, S, TB = {};
 
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -79,7 +80,7 @@ function vDrill(ex, showId) {
   <div class="qbox"><div class="tags"><span class="tag">${esc(exName(ex))}</span><span class="tag">${esc(q.subject)}</span>${set.rv.includes(id) ? '<span class="tag rv">復習</span>' : ''}</div>
   <p class="qtext">${esc(q.q)}</p>
   <div class="ch">${q.choices.map((c, i) => `<button data-c="${i}" ${done ? 'disabled' : ''} class="${done && i === q.answer ? 'ok' : done && i === picked ? 'ng' : ''}"><span>${'アイウエ'[i]}</span>${esc(c)}</button>`).join('')}</div>
-  ${done ? `<div class="ex"><div class="jd ${ok ? 'ok' : 'ng'}">${ok ? '正解' : `不正解（正解は ${'アイウエ'[q.answer]}）`}</div><p>${esc(q.exp)}</p>
+  ${done ? `<div class="ex"><div class="jd ${ok ? 'ok' : 'ng'}">${ok ? '正解' : `不正解（正解は ${'アイウエ'[q.answer]}）`}</div><p>${esc(q.exp)}</p>${ok ? flagBtn(id) : '<p class="tbin">この論点は教科書に入りました</p>'}
     <div class="next">${nextId ? `<a class="btn" href="#/drill/${ex}">次の問題へ</a>` : `<a class="btn" href="#/result/${ex}">結果を見る</a>`}</div></div>` : ''}
   </div></div>`;
   const nx = $m.querySelector(`.next a[href="#/drill/${ex}"]`); // URLが同じなので hashchange が起きない→直接描画
@@ -87,13 +88,20 @@ function vDrill(ex, showId) {
   if (!done) $m.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { answer(ex, id, +b.dataset.c); vDrill(ex, id); });
   scrollTo(0, 0);
 }
+const flagBtn = id => `<button class="flag ${S.flag[id] ? 'on' : ''}" data-flag="${id}">${S.flag[id] ? '★ 教科書に入れました' : '☆ 気になる（教科書に入れる）'}</button>`;
+$m.addEventListener('click', e => {
+  const b = e.target.closest('[data-flag]'); if (!b) return;
+  const id = b.dataset.flag;
+  if (S.flag[id]) delete S.flag[id]; else S.flag[id] = today();
+  save(); b.outerHTML = flagBtn(id);
+});
 const itemHtml = (id, picked) => {
   const q = Q[id]; if (!q) return '';
   const ok = picked === q.answer;
   return `<div class="item"><div class="tags">${picked !== undefined ? `<span class="mark ${ok ? 'ok' : 'ng'}">${ok ? '○ 正解' : '× 不正解'}</span>` : ''}<span class="tag">${esc(q.subject)}</span></div>
   <p class="q">${esc(q.q)}</p>
   ${picked !== undefined && !ok ? `<p class="a ng">あなたの答え：${esc(q.choices[picked])}</p>` : ''}
-  <p class="a">正解：<b>${esc(q.choices[q.answer])}</b></p><p class="e">${esc(q.exp)}</p></div>`;
+  <p class="a">正解：<b>${esc(q.choices[q.answer])}</b></p><p class="e">${esc(q.exp)}</p>${flagBtn(id)}</div>`;
 };
 function vResult(ex) {
   const set = day()[ex], st = setStat(set);
@@ -129,6 +137,29 @@ function vReview() {
     ${l.length ? l.map(([id, since]) => itemHtml(id).replace('<div class="tags">', `<div class="tags"><span class="tag">${jpDate(since)}に間違い</span>`)).join('') : '<div class="empty">ありません</div>'}</div>`; }).join('')}</div>`
     : '<div class="empty">復習する問題はありません。</div>'}`;
 }
+// 教科書: 一度でも間違えた問題＋気になる印の問題の論点を、資格→科目の順に並べる
+function vBook() {
+  const ng = {};
+  for (const d of Object.keys(S.days).sort()) for (const s of Object.values(S.days[d])) for (const [id, c] of Object.entries(s.ans))
+    if (Q[id] && c !== Q[id].answer && !ng[id]) ng[id] = d;
+  const ids = [...new Set([...Object.keys(ng), ...Object.keys(S.flag)])].filter(id => Q[id]);
+  const md = d => { const [, m, dd] = d.split('-').map(Number); return `${m}月${dd}日`; };
+  const art = id => {
+    const q = Q[id], t = TB[id] || { title: q.subject, body: q.exp, sources: [] };
+    const last = (t.history || []).slice(-1)[0];
+    return `<article class="tbk"><div class="tags">${ng[id] ? `<span class="tag">${md(ng[id])}に間違えた</span>` : ''}${S.flag[id] ? '<span class="tag">気になる</span>' : ''}</div>
+    <h3 class="mincho">${esc(t.title)}</h3>${t.body.split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('')}
+    ${t.sources?.length ? `<ul class="src">${t.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('')}</ul>` : ''}
+    <div class="ck">${t.checked ? `${md(t.checked)}にWebで確認済み` : 'Webでの確認待ち'}${last ? `　/ ${md(last.date)}に修正` : ''}</div>
+    <details><summary>元の問題を見る</summary><p class="q">${esc(q.q)}</p><p class="a">正解：<b>${esc(q.choices[q.answer])}</b></p></details></article>`;
+  };
+  $m.innerHTML = `<header class="hd"><div><h1 class="mincho">教科書</h1><div class="date">間違えた問題と「気になる」を付けた問題の論点が、科目ごとにたまります。内容は毎日Webで確認しています。</div></div></header>
+  ${ids.length ? `<div class="two">${exams().map(e => { const l = ids.filter(id => Q[id].exam === e.id);
+    return `<div class="card-like" style="--c:var(--${e.id === 'guide' ? 'red' : 'grn'});--cbg:var(--${e.id === 'guide' ? 'redbg' : 'grnbg'})"><h2 class="sec mincho">${e.name}　${l.length}項目</h2>
+    ${l.length ? e.subjects.map(s => { const m = l.filter(id => Q[id].subject === s).sort();
+      return m.length ? `<h3 class="subj">${esc(s)}</h3>${m.map(art).join('')}` : ''; }).join('') : '<div class="empty">まだありません</div>'}</div>`; }).join('')}</div>`
+    : '<div class="empty">まだ項目がありません。ドリルで間違えた問題や、「気になる」を押した問題がここにまとまります。</div>'}`;
+}
 function vSettings() {
   const cnt = ex => BANK.questions.filter(q => q.exam === ex).length;
   $m.innerHTML = `<header class="hd"><div><h1 class="mincho">設定</h1></div></header>
@@ -144,18 +175,20 @@ function vSettings() {
 
 function route() {
   const [, a, b] = location.hash.split('/');
-  const tab = { progress: 'progress', review: 'review', settings: 'settings' }[a] || 'today';
+  const tab = { progress: 'progress', review: 'review', book: 'book', settings: 'settings' }[a] || 'today';
   document.querySelectorAll('.tb a').forEach(x => x.classList.toggle('on', x.dataset.tab === tab));
   if (a === 'drill' && Q && b in EX) vDrill(b);
   else if (a === 'result' && b in EX) vResult(b);
   else if (a === 'progress') vProgress();
   else if (a === 'review') vReview();
+  else if (a === 'book') vBook();
   else if (a === 'settings') vSettings();
   else vToday();
   if (a !== 'drill') scrollTo(0, 0);
 }
-fetch('questions.json?v=' + Date.now().toString().slice(0, 7)).then(r => r.json()).then(b => {
-  BANK = b; for (const q of b.questions) Q[q.id] = q;
-  S = Object.assign({ per: 10, days: {}, pool: {} }, load());
+const v = Date.now().toString().slice(0, 7);
+Promise.all([fetch('questions.json?v=' + v).then(r => r.json()), fetch('textbook.json?v=' + v).then(r => r.json()).catch(() => ({ items: {} }))]).then(([b, t]) => {
+  BANK = b; for (const q of b.questions) Q[q.id] = q; TB = t.items || {};
+  S = Object.assign({ per: 10, days: {}, pool: {}, flag: {} }, load());
   addEventListener('hashchange', route); route();
 }).catch(() => { $m.innerHTML = '<div class="empty">問題を読み込めませんでした。通信を確認して再読み込みしてください。</div>'; });

@@ -16,7 +16,7 @@ const U = process.argv[2] || 'http://localhost:8790/';
     // 毎回アを選ぶ（正解位置はばらしてあるので数問は外れる）
     for (let i = 0; i < 10; i++) {
       await pg.locator('.ch button').first().click();
-      if (i === 0) { await pg.waitForTimeout(200); await S('2-answered'); r.exp = await pg.locator('.ex p').count() === 1; }
+      if (i === 0) { await pg.waitForTimeout(200); await S('2-answered'); r.exp = await pg.locator('.ex p:not(.tbin)').count() === 1; }
       const nx = pg.locator('.next .btn'); await nx.click(); await pg.waitForTimeout(80);
     }
     await pg.waitForTimeout(300); await S('3-result'); r.result = (await pg.locator('.item').count()) === 10;
@@ -31,7 +31,7 @@ const U = process.argv[2] || 'http://localhost:8790/';
     const tday = Object.keys(rv.days).sort().pop();
     r.reviewFirst = rv.days[tday].guide.rv.length === Math.min(pool, 10);
     r.streak = (await pg.locator('.streak').innerText()).includes('1日連続');
-    for (const [h, n] of [['#/progress', '6-progress'], ['#/review', '7-review'], ['#/settings', '8-settings']]) { await pg.goto(U + h); await pg.waitForTimeout(300); await S(n); await pg.screenshot({ path: `shots/${tag}-${n}-full.png`, fullPage: true }); }
+    for (const [h, n] of [['#/progress', '6-progress'], ['#/review', '7-review'], ['#/book', '9-book'], ['#/settings', '8-settings']]) { await pg.goto(U + h); await pg.waitForTimeout(300); await S(n); await pg.screenshot({ path: `shots/${tag}-${n}-full.png`, fullPage: true }); if (h === '#/book') r.book = (await pg.locator('.tbk').count()) > 0 && (await pg.locator('.tbk h3').first().innerText()).length > 0; }
     r.overflow = await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
     r.noErr = errs.length === 0;
     const bad = Object.entries(r).filter(([, v]) => !v).map(([k]) => k);

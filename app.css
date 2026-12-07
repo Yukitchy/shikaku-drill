@@ -83,8 +83,24 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .seg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
 .seg button{padding:11px 0;border:1.5px solid var(--line);border-radius:10px;background:#fff;font-weight:700;font-variant-numeric:tabular-nums}
 .seg button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+/* 気になる・教科書 */
+.flag{display:inline-block;margin-top:12px;font-size:13px;font-weight:500;color:var(--c,var(--ink));border:1px solid currentColor;border-radius:999px;padding:5px 14px}
+.flag.on{background:var(--c,var(--ink));border-color:var(--c,var(--ink));color:#fff}
+.tbin{font-size:13px!important;color:var(--sub);margin-top:10px}
+.subj{font-size:14px;font-weight:700;color:var(--c);margin:20px 0 10px;padding-left:10px;border-left:3px solid var(--c)}
+.tbk{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px;margin-bottom:12px}
+.tbk h3{font-size:19px;line-height:1.5;margin:2px 0 10px}
+.tbk>p{font-size:16px;line-height:1.95;margin-bottom:10px}
+.src{list-style:none;font-size:14px;margin:4px 0 8px}
+.src li{padding-left:1.1em;text-indent:-1.1em;margin-top:4px}
+.src li::before{content:"→ ";color:var(--sub)}
+.src a{color:var(--c);text-underline-offset:3px;word-break:break-all}
+.ck{font-size:12px;color:var(--sub);padding-top:8px;border-top:1px dashed var(--line)}
+.tbk details{margin-top:8px;font-size:14px}
+.tbk summary{cursor:pointer;color:var(--sub);padding:4px 0}
+.tbk details .q{margin:6px 0 4px}
 /* 下メニュー */
-.tb{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,252,245,.96);border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:5}
+.tb{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(255,252,245,.96);border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:5}
 .tb a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;text-decoration:none;color:var(--sub);padding:4px 0}
 .tb svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .tb a.on{color:var(--ink);font-weight:700}
@@ -96,5 +112,5 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .drill{max-width:680px;margin:0 auto}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
   .two .sec{margin-top:0}
-  .tb{left:50%;right:auto;bottom:16px;transform:translateX(-50%);width:480px;border:1px solid var(--line);border-radius:16px;padding:6px 0;box-shadow:0 6px 24px rgba(43,38,32,.08)}
+  .tb{left:50%;right:auto;bottom:16px;transform:translateX(-50%);width:560px;border:1px solid var(--line);border-radius:16px;padding:6px 0;box-shadow:0 6px 24px rgba(43,38,32,.08)}
 }
