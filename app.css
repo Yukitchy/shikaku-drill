@@ -7,6 +7,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .app{max-width:960px;margin:0 auto;padding:20px 20px 32px}
 .mincho{font-family:"Shippori Mincho",serif;font-weight:700;letter-spacing:.02em}
 /* ヘッダー */
+.brand{display:flex;align-items:center;gap:10px;width:max-content;padding:2px 0 14px;text-decoration:none}
+.brand img{display:block;height:28px;width:auto}
+.brand img+img{height:20px}
 .hd{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:8px 0 20px}
 .hd h1{font-size:28px;line-height:1.3}
 .hd .date{font-size:13px;color:var(--sub);margin-top:2px}
