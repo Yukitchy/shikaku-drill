@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -10,7 +10,7 @@
      "url": "https://www.gsi.go.jp/kankyochiri/koshouchousa-list.html"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "history": []
   },
   "g002": {
@@ -1458,15 +1458,33 @@
   "t054": {
    "title": "ヒースロー空港のIATAコードLHR",
    "body": "ロンドン・ヒースロー空港のIATA空港コードはLHRである。ロンドンを代表する国際空港であり、欧州方面の旅程では頻出するコードである。\n\nガトウィック空港はLGW、ロンドン・シティ空港はLCYであり、LONはロンドンの都市コードである。都市コードと空港コードの区別は、複数の空港を持つ都市で特に問われやすい。試験では周辺の数字や用語と組み合わせて問われることが多い。",
-   "sources": [],
-   "checked": null,
+   "sources": [
+    {
+     "label": "Heathrow Airport 公式サイト",
+     "url": "https://www.heathrow.com/"
+    },
+    {
+     "label": "London City Airport 公式サイト",
+     "url": "https://www.londoncityairport.com/"
+    },
+    {
+     "label": "London Gatwick Airport 公式サイト",
+     "url": "https://www.gatwickairport.com/"
+    }
+   ],
+   "checked": "2026-12-15",
    "history": []
   },
   "t055": {
    "title": "シャルル・ド・ゴール空港のコードCDG",
    "body": "パリのシャルル・ド・ゴール空港のIATA空港コードはCDGである。パリの主要国際空港であり、空港名の頭文字ではなく固有のコードとして覚える必要がある。\n\nオルリー空港はORY、PARはパリの都市コードである。CDGとORYの使い分けはパリ到着便の旅程表で問われやすく、都市コードPARとの混同にも注意する。試験では周辺の数字や用語と組み合わせて問われることが多い。",
-   "sources": [],
-   "checked": null,
+   "sources": [
+    {
+     "label": "Paris Aéroport 公式サイト",
+     "url": "https://www.parisaeroport.fr/en"
+    }
+   ],
+   "checked": "2026-12-15",
    "history": []
   },
   "t056": {
@@ -1476,30 +1494,48 @@
     {
      "label": "国土交通省「モントリオール条約に係る責任限度額の改正について」",
      "url": "https://www.mlit.go.jp/koku/koku_fr3_000012.html"
+    },
+    {
+     "label": "国土交通省「モントリオール条約の発効について」",
+     "url": "https://www.mlit.go.jp/kisha/kisha03/12/120926_2_.html"
     }
    ],
-   "checked": null,
+   "checked": "2026-12-15",
    "history": []
   },
   "t057": {
    "title": "ESTAの電子渡航認証としての性格",
    "body": "米国のESTAは、ビザ免除プログラムで渡航する際に必要となる電子渡航認証である。短期の商用や観光などで査証なしに渡航する旅行者が、事前にオンラインで申請し認証を受ける制度である。\n\nESTAは査証そのものではなく、永住権の申請制度でもない。認証を受けたことだけで入国が保証されるわけではなく、入国審査は到着時に別途行われる点も合わせて押さえる。",
-   "sources": [],
-   "checked": null,
+   "sources": [
+    {
+     "label": "U.S. Customs and Border Protection「What is the Electronic System for Travel Authorization (ESTA)?」",
+     "url": "https://www.help.cbp.gov/s/article/Article-1437?language=en_US"
+    }
+   ],
+   "checked": "2026-12-15",
    "history": []
   },
   "t058": {
    "title": "ESTAの有効期間と失効の条件",
    "body": "ESTAの有効期間は、原則として2年間またはパスポートの有効期限までのいずれか短い期間である。パスポートが先に期限を迎えれば、その時点でESTAも効力を失う扱いとなる。\n\n新しいパスポートを取得した場合はESTAも申請し直す必要がある。2年間という期間だけを覚えるのではなく、パスポートの期限と連動して失効する条件まで押さえることが要点である。",
-   "sources": [],
-   "checked": null,
+   "sources": [
+    {
+     "label": "U.S. Customs and Border Protection「What is the Electronic System for Travel Authorization (ESTA)?」",
+     "url": "https://www.help.cbp.gov/s/article/Article-1437?language=en_US"
+    },
+    {
+     "label": "在日米国大使館「ESTA（エスタ）申請」",
+     "url": "https://jp.usembassy.gov/ja/visas-ja/esta-information-ja/"
+    }
+   ],
+   "checked": "2026-12-15",
    "history": []
   },
   "t059": {
    "title": "CIQにおけるQの指す検疫",
    "body": "空港でのCIQのうち、Qは検疫（Quarantine）を指す。感染症などの侵入を防ぐため、人や動植物の衛生状態を確認する手続きであり、空港や港で入国前に行われる。\n\nCは税関（Customs）、Iは出入国管理（Immigration）を指す。保安検査はCIQには含まれない別の手続きであり、3文字それぞれの対応を一組で覚えることが要点である。",
    "sources": [],
-   "checked": null,
+   "checked": "2026-12-15",
    "history": []
   },
   "t060": {
@@ -1511,35 +1547,55 @@
      "url": "https://www.mlit.go.jp/kisha/kisha06/12/121219_.html"
     }
    ],
-   "checked": null,
+   "checked": "2026-12-15",
    "history": []
   },
   "t061": {
    "title": "座席を使わない幼児の国際航空運賃",
    "body": "IATAの国際航空運賃で、2歳未満の幼児が座席を使用しない場合に適用される運賃は大人運賃の10パーセントである。保護者の膝上などで旅行する幼児に対する割安な区分として設定されている。\n\n幼児が座席を使用する場合は小児運賃の扱いとなり、率は変わる。小児運賃の75パーセントと並べて、年齢と座席使用の有無で区分が決まる構造を押さえる。",
-   "sources": [],
-   "checked": null,
+   "sources": [
+    {
+     "label": "JAL「International - Is there a children's fare available for tickets?」",
+     "url": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000014511int"
+    }
+   ],
+   "checked": "2026-12-15",
    "history": []
   },
   "t062": {
    "title": "小児の国際航空運賃の割合",
    "body": "IATAの国際航空運賃で、2歳以上12歳未満の小児に適用される運賃は大人運賃の75パーセントである。国際線の小児区分はこの年齢帯に設定され、大人と同額ではない。\n\n2歳未満で座席を使用しない幼児は大人運賃の10パーセントであり、小児の75パーセントとは大きく異なる。国内線の小児運賃の割合とは基準が異なるため、国際運賃の数字として整理する。",
-   "sources": [],
-   "checked": null,
+   "sources": [
+    {
+     "label": "JAL「International - Is there a children's fare available for tickets?」",
+     "url": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000014511int"
+    }
+   ],
+   "checked": "2026-12-15",
    "history": []
   },
   "t063": {
    "title": "EUの夏時間の終了時期",
    "body": "欧州連合（EU）の夏時間は10月の最終日曜日に終了する。夏時間の期間中は時計が1時間進められており、終了時に標準時へ戻るため、日本との時差は1時間広がる。\n\n開始は3月の最終日曜日であり、開始と終了はともに最終日曜日でそろっている。米国の終了時期とは異なるため、欧州と米国で切り替え日がずれる点が時差計算の要点となる。試験では周辺の数字や用語と組み合わせて問われることが多い。",
-   "sources": [],
-   "checked": null,
+   "sources": [
+    {
+     "label": "EUR-Lex「Schedule for the summer-time period」",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021XC0427(01)"
+    }
+   ],
+   "checked": "2026-12-15",
    "history": []
   },
   "t064": {
    "title": "米国の夏時間の終了時期",
    "body": "米国の夏時間は11月の第1日曜日に終了する。終了後は標準時に戻り、東部時間ではUTC-5となるため、日本との時差は夏時間の時期より1時間広がる。\n\n開始は3月の第2日曜日であり、欧州連合の3月最終日曜日開始、10月最終日曜日終了とは規則が異なる。欧米で切り替え時期がずれる期間は時差計算を誤りやすいため注意する。試験では周辺の数字や用語と組み合わせて問われることが多い。",
-   "sources": [],
-   "checked": null,
+   "sources": [
+    {
+     "label": "NIST「Local Time FAQs」",
+     "url": "https://www.nist.gov/pml/time-and-frequency-division/local-time-faqs"
+    }
+   ],
+   "checked": "2026-12-15",
    "history": []
   },
   "t065": {
@@ -1551,7 +1607,7 @@
      "url": "https://whc.unesco.org/en/list/326/"
     }
    ],
-   "checked": null,
+   "checked": "2026-12-15",
    "history": []
   },
   "t066": {
@@ -1563,14 +1619,19 @@
      "url": "https://whc.unesco.org/en/list/274/"
     }
    ],
-   "checked": null,
+   "checked": "2026-12-15",
    "history": []
   },
   "t067": {
    "title": "オーストラリアの首都キャンベラ",
    "body": "オーストラリアの首都はキャンベラである。最大都市のシドニーや第二の都市メルボルンではなく、計画的に建設されたキャンベラが連邦の首都として置かれている。\n\nシドニーとメルボルンのどちらを首都とするかで争われた経緯から中間に首都が設けられたとされる都市である。最大都市が首都とは限らない例として、ブリスベンなど他の都市と区別して押さえる。",
-   "sources": [],
-   "checked": null,
+   "sources": [
+    {
+     "label": "Parliamentary Education Office「Canberra from above」",
+     "url": "https://peo.gov.au/understand-our-parliament/parliament-house/canberra-from-above"
+    }
+   ],
+   "checked": "2026-12-15",
    "history": []
   }
  }
