@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -22,21 +22,31 @@
      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0405_shinano/0405_shinano_00.html"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g003": {
    "title": "日本第2位の高峰 北岳",
    "body": "正解は北岳である。山梨県の赤石山脈にあり、富士山に次ぐ高さの山として知られる。南アルプスの最高峰であり、標高の高さと山脈の位置を合わせて押さえる山だ。\n\n奥穂高岳と槍ヶ岳は北アルプスの名峰であり、御嶽山は独立峰の火山である。第2位を問う場合は北岳であり、北アルプスの山々と取り違えないことが大切だ。富士山の次位という順位と、南アルプスの最高峰という位置づけの両方で出題される。",
-   "sources": [],
-   "checked": "2026-12-07",
+   "sources": [
+    {
+     "label": "環境省 南アルプス国立公園 見どころ・施設 北岳",
+     "url": "https://www.env.go.jp/nature/nationalparks/list/minamialps/spot/"
+    }
+   ],
+   "checked": "2026-12-16",
    "history": []
   },
   "g004": {
    "title": "瀬戸内海に面しない高知県",
    "body": "正解は高知県である。高知県は四国の南側で太平洋に面し、瀬戸内海には接していない。四国の中でも海の向きが他県と異なる点が見分けの鍵になる。\n\n香川県と愛媛県は瀬戸内海に面し、兵庫県も瀬戸内海と日本海の双方に面する。四国の県では、高知だけが太平洋側に大きく開いていると整理できる。地図上で四国の南側に位置することを確認すれば、瀬戸内海の県との区別は明確になる。",
-   "sources": [],
-   "checked": "2026-12-07",
+   "sources": [
+    {
+     "label": "e-Gov法令検索 瀬戸内海環境保全特別措置法",
+     "url": "https://laws.e-gov.go.jp/law/348AC1000000110"
+    }
+   ],
+   "checked": "2026-12-16",
    "history": []
   },
   "g005": {
@@ -48,7 +58,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g006": {
@@ -58,9 +68,13 @@
     {
      "label": "総務省 令和3年版地方財政白書 用語の説明",
      "url": "https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r03data/2021data/yougo.html"
+    },
+    {
+     "label": "総務省 令和7年版地方財政白書 用語の説明",
+     "url": "https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r07data/2025data/yougo.html"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g007": {
@@ -70,16 +84,20 @@
     {
      "label": "気象庁 親潮",
      "url": "https://www.data.jma.go.jp/kaiyou/data/db/hakodate/knowledge/oyashio.html"
+    },
+    {
+     "label": "気象庁 親潮",
+     "url": "https://ds.data.jma.go.jp/kaiyou/data/db/hakodate/knowledge/oyashio.html"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g008": {
    "title": "県名と異なる県庁所在地",
    "body": "正解は石川県である。石川県の県庁所在地は金沢市で、県名と市名が一致しない。県名がそのまま県庁所在地名になるとは限らない例として代表的である。\n\n福島県は福島市、長野県は長野市、広島県は広島市が県庁所在地で、いずれも県名と同名の市である。同名かどうかを市名で確認すると誤りを避けられる。金沢市のように県名と異なる例は他にもあるため、県庁所在地名を個別に確かめる習慣が有効だ。",
    "sources": [],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g009": {
@@ -91,7 +109,7 @@
      "url": "https://www.env.go.jp/nature/nationalparks/list/aso-kuju/"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g010": {
@@ -103,7 +121,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g011": {
@@ -113,16 +131,25 @@
     {
      "label": "国土地理院 日本の東西南北端点の経度緯度",
      "url": "https://web1.gsi.go.jp/KOKUJYOHO/center.htm"
+    },
+    {
+     "label": "国土地理院 日本の東西南北端点の経度緯度",
+     "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g012": {
    "title": "赤石山脈の通称 南アルプス",
    "body": "正解は南アルプスである。赤石山脈は長野県、山梨県、静岡県にまたがり、北岳などを擁する山脈である。日本アルプスを三分する一つとして位置づけられる。\n\n飛騨山脈が北アルプス、木曽山脈が中央アルプスである。東アルプスという通称はこの三分法にはない。最高峰の北岳とともに赤石山脈を覚えると定着しやすい。三山脈の通称と正式名の対応表を作ると、日本の山地の骨格が一度に整理できる。",
-   "sources": [],
-   "checked": "2026-12-07",
+   "sources": [
+    {
+     "label": "環境省 南アルプス国立公園ってどんなところ？",
+     "url": "https://kanto.env.go.jp/blog/2018/01/post-461.html"
+    }
+   ],
+   "checked": "2026-12-16",
    "history": []
   },
   "g013": {
@@ -132,9 +159,13 @@
     {
      "label": "国土交通省近畿地方整備局 琵琶湖河川事務所",
      "url": "https://www.kkr.mlit.go.jp/biwako/info/faq/qlist/qlista/a53.html"
+    },
+    {
+     "label": "国土交通省 日本の川 瀬田川",
+     "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0608_setagawa/0608_setagawa_00.html"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g014": {
@@ -146,7 +177,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g015": {
@@ -158,7 +189,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-16",
    "history": []
   },
   "g016": {
@@ -170,7 +201,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-16",
    "history": []
   },
   "g017": {
