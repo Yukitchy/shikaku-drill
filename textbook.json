@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -211,9 +211,13 @@
     {
      "label": "奈良県 飛鳥・藤原を世界遺産に",
      "url": "https://www.pref.nara.lg.jp/n002/61023.html"
+    },
+    {
+     "label": "奈良県 専門家前編",
+     "url": "https://www.pref.nara.lg.jp/narakikimanyo/2839.html"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g018": {
@@ -225,7 +229,7 @@
      "url": "https://www.pref.nara.lg.jp/ikasu-nara/ijin/tenmu/index.html"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g019": {
@@ -237,7 +241,7 @@
      "url": "https://www.kkr.mlit.go.jp/asuka/initiatives-heijo/about.html"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g020": {
@@ -247,9 +251,13 @@
     {
      "label": "神奈川県立金沢文庫 御成敗式目",
      "url": "https://www.klnet.pref.kanagawa.jp/uploads/2020/12/031goseibaisikimoku.pdf"
+    },
+    {
+     "label": "神奈川県立公文書館 主な資料（中世資料）御成敗式目",
+     "url": "https://archives.pref.kanagawa.jp/business/document-guide/chuse.html"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g021": {
@@ -261,7 +269,7 @@
      "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000005633.html"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g022": {
@@ -273,7 +281,7 @@
      "url": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/toshi14.html"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g023": {
@@ -285,7 +293,7 @@
      "url": "https://www.city.shinshiro.lg.jp/kanko/meisyo/nagashino-shitaragah.html"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g024": {
@@ -297,7 +305,7 @@
      "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/08/m-exhbt/20170102AM/sankinkoutai.pdf"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g025": {
@@ -309,7 +317,7 @@
      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030442546"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g026": {
@@ -321,7 +329,7 @@
      "url": "https://www.ndl.go.jp/modern/cha1/description01.html"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g027": {
@@ -331,9 +339,13 @@
     {
      "label": "外務省 日米修好通商条約",
      "url": "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/akebono/09.html"
+    },
+    {
+     "label": "文化庁 文化遺産オンライン 日米修好通商条約",
+     "url": "https://online.bunka.go.jp/db/heritages/detail/135547"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g028": {
@@ -345,7 +357,7 @@
      "url": "https://nijo-jocastle.city.kyoto.lg.jp/introduction/highlights/history/"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g029": {
@@ -357,7 +369,7 @@
      "url": "https://www.archives.go.jp/ayumi/kobetsu/m04_1871_04.html"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g030": {
@@ -367,17 +379,35 @@
     {
      "label": "国立公文書館 大日本帝国憲法公布原本特別展示",
      "url": "https://www.archives.go.jp/news/pdf/20231106.pdf"
+    },
+    {
+     "label": "国立公文書館 大日本帝国憲法",
+     "url": "https://www.archives.go.jp/owning/mini_img/4-4.html"
     }
    ],
-   "checked": "2026-12-08",
+   "checked": "2026-12-17",
    "history": []
   },
   "g031": {
    "title": "下関条約と日清戦争の講和",
-   "body": "正解は下関条約である。日清戦争の講和条約として結ばれ、清から日本への台湾などの割譲を含む内容で知られる。戦争と講和条約の組合せを問う問題である。\n\nポーツマス条約は日露戦争の講和条約であり、日朝修好条規や江華島条約は朝鮮との関係に関わる条約である。戦争ごとに講和の場と条約名を対応させて覚える。下関という地名が条約名になっている点も、日清戦争の講和を特定する手がかりになる。",
-   "sources": [],
-   "checked": "2026-12-09",
-   "history": []
+   "body": "正解は下関条約である。日清戦争の講和条約として1895年に結ばれ、清から日本への台湾などの割譲を含む内容で知られる。戦争と講和条約の組合せを問う問題である。\n\nポーツマス条約は日露戦争の講和条約である。日朝修好条規は1876年に朝鮮との間で結ばれた条約であり、江華島で調印されたため江華島条約とも呼ばれる同一の条約である。戦争ごとに講和の場と条約名を対応させて覚える。下関という地名が条約名になっている点も、日清戦争の講和を特定する手がかりになる。",
+   "sources": [
+    {
+     "label": "国立国会図書館 史料にみる日本の近代 日清戦争",
+     "url": "https://www.ndl.go.jp/modern/cha2/description23.html"
+    },
+    {
+     "label": "国立国会図書館 レファレンス協同データベース 日朝修好条規",
+     "url": "https://crd.ndl.go.jp/reference/entry/reference/show?id=1000083492&page=ref_view&rnk=1&mcmd=25&st=ref_cnt_all&asc=desc&pg=2&fi=8_23+3_%E6%96%87%E7%8C%AE%E8%AA%BF%E6%9F%BB+5_%E4%B8%80%E8%88%AC+4_%E4%B8%80%E8%88%AC&lsmp=1&type=reference"
+    }
+   ],
+   "checked": "2026-12-17",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "change": "日朝修好条規と江華島条約を別の条約のように並べていた説明を、同一条約の別名である旨に訂正した"
+    }
+   ]
   },
   "g032": {
    "title": "ポーツマス条約とアメリカの仲介",
