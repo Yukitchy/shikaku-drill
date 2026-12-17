@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -412,8 +412,13 @@
   "g032": {
    "title": "ポーツマス条約とアメリカの仲介",
    "body": "正解はアメリカである。日露戦争の講和であるポーツマス条約は、アメリカ大統領の仲介で交渉が進められた。講和会議の場所がアメリカであった点も手がかりになる。\n\nイギリスは日英同盟の相手国として知られ、ドイツやフランスは仲介国ではない。日清戦争の下関条約と混同せず、日露戦争ではアメリカ仲介と結び付ける。仲介した大統領の名前まで併せて問われる場合があるため、国名と人物を一緒に押さえたい。",
-   "sources": [],
-   "checked": "2026-12-09",
+   "sources": [
+    {
+     "label": "米国国務省 Office of the Historian ポーツマス条約",
+     "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty"
+    }
+   ],
+   "checked": "2026-12-18",
    "history": []
   },
   "g033": {
@@ -423,9 +428,13 @@
     {
      "label": "e-Gov法令検索 日本国憲法",
      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
+    },
+    {
+     "label": "国立国会図書館 日本国憲法の誕生 年表",
+     "url": "https://www.ndl.go.jp/constitution/etc/history.html"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g034": {
@@ -437,7 +446,7 @@
      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g035": {
@@ -449,7 +458,7 @@
      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g036": {
@@ -461,7 +470,7 @@
      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g037": {
@@ -473,7 +482,7 @@
      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g038": {
@@ -485,7 +494,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g039": {
@@ -495,16 +504,25 @@
     {
      "label": "日本芸術文化振興会 ユネスコ無形文化遺産 能楽への誘い 歴史",
      "url": "https://www2.ntj.jac.go.jp/unesco/noh/jp/history/"
+    },
+    {
+     "label": "文化庁 国指定文化財等データベース 能ワキ方",
+     "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/303/2"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g040": {
    "title": "おくのほそ道と松尾芭蕉",
    "body": "正解は松尾芭蕉である。松尾芭蕉が東北や北陸を旅して著した紀行文がおくのほそ道であり、俳諧の文学として日本文学史に大きな位置を占めている。\n\n与謝蕪村と小林一茶も俳諧で知られるが時代や作風が異なり、正岡子規は近代俳句の革新者である。紀行文と旅の結び付きでは芭蕉が正解となる。作品名から作者を問う形は文学史の基本であり、旅の記録である点が作品特定の手がかりになる。",
-   "sources": [],
-   "checked": "2026-12-09",
+   "sources": [
+    {
+     "label": "国立国会図書館 NDLサーチ おくのほそ道",
+     "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031881961"
+    }
+   ],
+   "checked": "2026-12-18",
    "history": []
   },
   "g041": {
@@ -516,7 +534,7 @@
      "url": "https://webarchives.tnm.jp/imgsearch/show/C0015288"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g042": {
@@ -528,7 +546,7 @@
      "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g043": {
@@ -540,7 +558,7 @@
      "url": "https://www.isejingu.or.jp/first/beginner_sengu.html"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g044": {
@@ -552,14 +570,19 @@
      "url": "https://kyoto-museums.city.kyoto.lg.jp/feature-column/fest/"
     }
    ],
-   "checked": "2026-12-09",
+   "checked": "2026-12-18",
    "history": []
   },
   "g045": {
    "title": "日本三名園と栗林公園の位置づけ",
    "body": "正解は栗林公園である。栗林公園は香川県高松市の名園だが、日本三名園には含まれない。優れた庭園であることと、三名園に数えられることは別の話である。\n\n日本三名園は、石川県の兼六園、茨城県の偕楽園、岡山県の後楽園である。庭園名と所在地を三つ組で覚え、四つ目の名園を除外できるようにしておく。三名園と並んで優れた庭園が選択肢に入る形が定番であり、含まれないものを問う出題に強くなる。",
-   "sources": [],
-   "checked": "2026-12-09",
+   "sources": [
+    {
+     "label": "石川県 兼六園とは",
+     "url": "https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/about.html"
+    }
+   ],
+   "checked": "2026-12-18",
    "history": []
   },
   "g046": {
@@ -569,9 +592,13 @@
     {
      "label": "下呂温泉観光協会 観る・あそぶ",
      "url": "https://www.gero-spa.com/spot/"
+    },
+    {
+     "label": "下呂市 下呂温泉の紹介",
+     "url": "https://www.city.gero.lg.jp/site/kanko/1258.html"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-18",
    "history": []
   },
   "g047": {
