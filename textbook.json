@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -608,16 +608,33 @@
     {
      "label": "中部経済産業局 伝統的工芸品産業支援補助金",
      "url": "https://www.chubu.meti.go.jp/c50densan/kobo_2024/20240419/index.html"
+    },
+    {
+     "label": "政府広報オンライン Highlighting Japan 輪島塗",
+     "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202101/202101_05_jp.html"
+    },
+    {
+     "label": "経済産業省 METI Journal 輪島塗",
+     "url": "https://journal.meti.go.jp/p/33461/"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g048": {
    "title": "有田焼の産地 佐賀県",
    "body": "正解は佐賀県である。有田焼は佐賀県有田町を産地とする陶磁器であり、地名がそのまま産地を示す。九州の焼き物の産地を問う代表的な問題である。\n\n長崎県には波佐見焼、福岡県や熊本県にも焼き物の産地があるが、有田は佐賀県である。伊万里焼と関係が深い歴史を持つ点も、周辺知識として問われやすい。有田焼は陶磁器の産地として九州の地理と結び付き、町名から県名を答える形で出題される。",
-   "sources": [],
-   "checked": "2026-12-10",
+   "sources": [
+    {
+     "label": "佐賀県 伊万里・有田焼",
+     "url": "https://www.pref.saga.lg.jp/kiji00325421/index.html"
+    },
+    {
+     "label": "有田町 有田町の概要",
+     "url": "https://www.town.arita.lg.jp/kiji003475/index.html"
+    }
+   ],
+   "checked": "2026-12-19",
    "history": []
   },
   "g049": {
@@ -629,7 +646,7 @@
      "url": "https://www.unesco.org/en/about-us/practical-info"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g050": {
@@ -639,9 +656,13 @@
     {
      "label": "e-Gov法令検索 通訳案内士法",
      "url": "https://laws.e-gov.go.jp/law/324AC0000000210"
+    },
+    {
+     "label": "観光庁 全国通訳案内士とは",
+     "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/tsuyaku_guide/zenkoku_annaishi.html"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g051": {
@@ -651,9 +672,13 @@
     {
      "label": "e-Gov法令検索 通訳案内士法",
      "url": "https://laws.e-gov.go.jp/law/324AC0000000210"
+    },
+    {
+     "label": "観光庁 全国通訳案内士とは",
+     "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/tsuyaku_guide/zenkoku_annaishi.html"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g052": {
@@ -669,7 +694,7 @@
      "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/tsuyaku_guide/zenkoku_annaishi/gaiyo.html"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g053": {
@@ -681,7 +706,7 @@
      "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/jizoku_kankochi/anzenkakuho/inbound/tool.html"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g054": {
@@ -697,7 +722,7 @@
      "url": "https://www.japan.travel/en/plan/hotline/"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g055": {
@@ -709,7 +734,7 @@
      "url": "https://www.mlit.go.jp/common/001236569.pdf"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g056": {
@@ -721,7 +746,7 @@
      "url": "https://www.mlit.go.jp/common/001236569.pdf"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g057": {
@@ -733,7 +758,7 @@
      "url": "https://www.mlit.go.jp/common/001236569.pdf"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g058": {
@@ -745,7 +770,7 @@
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000170795.html"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g059": {
@@ -757,7 +782,7 @@
      "url": "https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g060": {
@@ -769,7 +794,7 @@
      "url": "https://www.mlit.go.jp/kankocho/content/001991724.pdf"
     }
    ],
-   "checked": "2026-12-10",
+   "checked": "2026-12-19",
    "history": []
   },
   "g061": {
@@ -781,7 +806,7 @@
      "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/jizoku_kankochi/jizokukano_taisei/overtourism.html"
     }
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-19",
    "history": []
   },
   "g062": {
