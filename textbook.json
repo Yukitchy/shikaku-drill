@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -1036,9 +1036,17 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0000000239"
+    },
+    {
+     "label": "e-Gov法令検索「旅行業法」",
+     "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
+    },
+    {
+     "label": "観光庁「営業保証金制度の概要」",
+     "url": "https://www.mlit.go.jp/kankocho/content/810001446.pdf"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t011": {
@@ -1048,9 +1056,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0000000239"
+    },
+    {
+     "label": "e-Gov法令検索「旅行業法」",
+     "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t012": {
@@ -1060,9 +1072,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0000000239"
+    },
+    {
+     "label": "e-Gov法令検索「旅行業法」",
+     "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t013": {
@@ -1072,9 +1088,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0000000239"
+    },
+    {
+     "label": "e-Gov法令検索「旅行業法」",
+     "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t014": {
@@ -1084,9 +1104,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0000000239"
+    },
+    {
+     "label": "e-Gov法令検索「旅行業法」",
+     "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t015": {
@@ -1096,9 +1120,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0000000239"
+    },
+    {
+     "label": "e-Gov法令検索「旅行業法」",
+     "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t016": {
@@ -1108,9 +1136,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0000000239"
+    },
+    {
+     "label": "e-Gov法令検索「旅行業法」",
+     "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t017": {
@@ -1120,9 +1152,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0000000239"
+    },
+    {
+     "label": "e-Gov法令検索「旅行業法」第14条",
+     "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t018": {
@@ -1132,9 +1168,13 @@
     {
      "label": "全国旅行業協会「標準旅行業約款（令和8年4月1日から適用）」",
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
+    },
+    {
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」第8条",
+     "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t019": {
@@ -1144,9 +1184,13 @@
     {
      "label": "全国旅行業協会「標準旅行業約款（令和8年4月1日から適用）」",
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
+    },
+    {
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」別表第一",
+     "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t020": {
@@ -1156,9 +1200,13 @@
     {
      "label": "全国旅行業協会「標準旅行業約款（令和8年4月1日から適用）」",
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
+    },
+    {
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」別表第一",
+     "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t021": {
@@ -1168,22 +1216,31 @@
     {
      "label": "全国旅行業協会「標準旅行業約款（令和8年4月1日から適用）」",
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
+    },
+    {
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」別表第一",
+     "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": []
   },
   "t022": {
    "title": "募集型の旅行代金増額の通知期限",
-   "body": "募集型企画旅行で運送や宿泊の運賃・料金の改訂により旅行代金を増額する場合、その通知は旅行開始日の前日から起算してさかのぼって15日目に当たる日より前に行わなければならない。\n\n増額の通知がこの期限を過ぎたときは、旅行者は取消料を支払わずに契約を解除できる扱いと結び付く。減額の場合は事情が異なり、増額にだけ期限の制約がある点が問われやすい。",
+   "body": "募集型企画旅行で運送や宿泊の運賃・料金の改訂により旅行代金を増額する場合、その通知は旅行開始日の前日から起算してさかのぼって15日目に当たる日より前に行わなければならない。\n\n旅行代金が増額されたときは、旅行者は旅行開始前に取消料を支払うことなく契約を解除できる。減額の場合は事情が異なり、増額にだけ通知期限の制約がある点が問われやすい。",
    "sources": [
     {
-     "label": "全国旅行業協会「標準旅行業約款（令和8年4月1日から適用）」",
-     "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」第14条第2項・第16条第2項第2号",
+     "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-12",
-   "history": []
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "無取消料解除の条件を通知期限の経過ではなく旅行代金の増額自体（第16条第2項第2号）に直した。"
+    }
+   ]
   },
   "t023": {
    "title": "国内募集型の催行中止の通知期限",
@@ -1192,9 +1249,13 @@
     {
      "label": "全国旅行業協会「標準旅行業約款（令和8年4月1日から適用）」",
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
+    },
+    {
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」第17条第3項",
+     "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "history": [
     {
      "date": "2026-12-12",
@@ -1204,19 +1265,24 @@
   },
   "t024": {
    "title": "海外募集型の催行中止の通知期限",
-   "body": "海外の募集型企画旅行で最少催行人員に達せず旅行を中止する場合、ピーク時以外は旅行開始日の前日から起算してさかのぼって23日目に当たる日までに旅行者に通知しなければならない。\n\nピーク時に開始する旅行では33日目までとさらに早くなる。国内旅行の13日目より海外が長いのは、渡航準備に時間を要することと対応しており、国内と海外の数字の入れ替えに注意する。",
+   "body": "海外の募集型企画旅行で最少催行人員に達せず旅行を中止する場合、ピーク時以外は旅行開始日の前日から起算してさかのぼって23日目に当たる日より前に旅行者に通知しなければならない。\n\nピーク時に開始する旅行では33日目に当たる日より前とさらに早くなる。国内旅行の13日目に当たる日より前より海外が長いのは、渡航準備に時間を要することと対応しており、国内と海外の数字の入れ替えに注意する。",
    "sources": [
     {
-     "label": "全国旅行業協会「標準旅行業約款（令和8年4月1日から適用）」第17条第3項",
-     "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」第17条第3項",
+     "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     },
     {
-     "label": "観光庁「旅行業法及び省令等」標準旅行業約款（令和8年3月9日改正反映）",
+     "label": "観光庁「旅行業法及び省令等」",
      "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/ryokogyoho/ho_shorei.html"
     }
    ],
-   "checked": "2026-12-13",
-   "history": []
+   "checked": "2026-12-21",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "change": "催行中止の通知期限を「23日目に当たる日まで」「33日目まで」から標準旅行業約款第17条第3項の「23日目に当たる日より前」「33日目に当たる日より前」に直した。"
+    }
+   ]
   },
   "t025": {
    "title": "海外旅行の死亡補償金の額",
