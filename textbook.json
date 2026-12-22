@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -8,9 +8,13 @@
     {
      "label": "国土地理院 調査実施湖沼一覧",
      "url": "https://www.gsi.go.jp/kankyochiri/koshouchousa-list.html"
+    },
+    {
+     "label": "滋賀県「琵琶湖の概要」",
+     "url": "https://www.pref.shiga.lg.jp/de51/2878.html"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-23",
    "history": []
   },
   "g002": {
@@ -1570,7 +1574,7 @@
      "url": "https://www.env.go.jp/park/towada/intro/"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": []
   },
   "t041": {
@@ -1580,9 +1584,13 @@
     {
      "label": "文化庁「List of World Heritage sites in Japan」",
      "url": "https://www.bunka.go.jp/english/policy/cultural_properties/introduction/world_heritage/list/"
+    },
+    {
+     "label": "文化庁「日本の世界遺産一覧」",
+     "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": []
   },
   "t042": {
@@ -1594,14 +1602,19 @@
      "url": "https://www.mlit.go.jp/tagengo-db/R1-02511.html"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": []
   },
   "t043": {
    "title": "秋芳洞のある山口県",
    "body": "鍾乳洞「秋芳洞」があるのは山口県である。美祢市秋芳町の秋吉台の下に広がる日本最大級の鍾乳洞で、特別天然記念物として保護され、内部が観光洞として公開されている。\n\n秋吉台のカルスト台地と秋芳洞は一体の観光地として扱われる。島根県や広島県など近隣県の鍾乳洞と混同しやすいため、秋芳洞と秋吉台を山口県と結び付けて覚える。試験では周辺の数字や用語と組み合わせて問われることが多い。",
-   "sources": [],
-   "checked": "2026-12-14",
+   "sources": [
+    {
+     "label": "文化庁 文化遺産データベース「秋芳洞」",
+     "url": "https://online.bunka.go.jp/db/heritages/detail/139487"
+    }
+   ],
+   "checked": "2026-12-23",
    "history": []
   },
   "t044": {
@@ -1611,9 +1624,17 @@
     {
      "label": "文化庁「List of World Heritage sites in Japan」",
      "url": "https://www.bunka.go.jp/english/policy/cultural_properties/introduction/world_heritage/list/"
+    },
+    {
+     "label": "文化庁「日本の世界遺産一覧」",
+     "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
+    },
+    {
+     "label": "文化庁広報誌ぶんかる「三内丸山遺跡」",
+     "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_002.html"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": []
   },
   "t045": {
@@ -1623,16 +1644,29 @@
     {
      "label": "文化庁「List of World Heritage sites in Japan」",
      "url": "https://www.bunka.go.jp/english/policy/cultural_properties/introduction/world_heritage/list/"
+    },
+    {
+     "label": "文化庁「日本の世界遺産一覧」",
+     "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
+    },
+    {
+     "label": "文化庁 国指定文化財等データベース「白川郷・五箇山の合掌造り集落」",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/901/4"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": []
   },
   "t046": {
    "title": "現存天守に含まれない熊本城",
    "body": "現存12天守に含まれないのは熊本城である。熊本城の天守は再建されたものであり、江戸時代以前から残る天守ではないため、現存天守の数には数えられない。\n\n犬山城、松江城、丸亀城はいずれも現存天守を持つ城である。現存12天守の顔ぶれと、国宝に指定された天守を持つ城の範囲は重なる部分が多く、併せて問われやすい。試験では周辺の数字や用語と組み合わせて問われることが多い。",
-   "sources": [],
-   "checked": "2026-12-14",
+   "sources": [
+    {
+     "label": "熊本市「昭和35年の天守再建」",
+     "url": "https://www.city.kumamoto.jp/kiji00361088/3_61088_423389_up_l146md4o.pdf"
+    }
+   ],
+   "checked": "2026-12-23",
    "history": []
   },
   "t047": {
@@ -1640,11 +1674,11 @@
    "body": "八重山諸島にあり赤瓦の集落で知られる島は竹富島である。石垣島の近海に位置する島で、赤瓦の屋根と白砂の道、石垣に囲まれた伝統的な集落景観が残されている。\n\n久米島は沖縄諸島に属し、渡嘉敷島は慶良間諸島に属する島であり、伊江島は本島北部沖の島である。八重山諸島という位置と赤瓦の町並みという特徴を竹富島に結び付けて覚える。試験では周辺の数字や用語と組み合わせて問われることが多い。",
    "sources": [
     {
-     "label": "沖縄県「沖縄県外来種対策行動計画」資料（島嶼群の分類）",
+     "label": "沖縄県資料（島嶼群の分類）",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/004/820/noyagiplan.pdf"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": [
     {
      "date": "2026-12-14",
@@ -1655,36 +1689,41 @@
   "t048": {
    "title": "みちのくの小京都と呼ばれる角館",
    "body": "武家屋敷が残り「みちのくの小京都」と呼ばれる秋田県の町は角館である。仙北市角館の武家屋敷通りには黒板塀と枝垂れ桜の並木が続き、歴史的な町並みとして知られている。\n\n遠野は岩手県、弘前は青森県、酒田は山形県の町であり、いずれも秋田県ではない。角館は秋田新幹線の停車駅でもあり、武家屋敷と桜の組合せで問われやすい。試験では周辺の数字や用語と組み合わせて問われることが多い。",
-   "sources": [],
-   "checked": "2026-12-14",
+   "sources": [
+    {
+     "label": "仙北市「角館の町並み」",
+     "url": "https://www.city.semboku.akita.jp/sightseeing/spot/07_matinami.html"
+    }
+   ],
+   "checked": "2026-12-23",
    "history": []
   },
   "t049": {
    "title": "12月のロンドンとの時差計算",
    "body": "12月に日本が正午のとき、ロンドンの時刻は午前3時である。日本はUTC+9であり、12月のロンドンは冬時間でUTC+0のため時差は9時間となり、正午から9時間を引いた時刻になる。\n\n夏時間の時期はロンドンがUTC+1となり時差は8時間に縮まる。12月という条件が冬時間を示すため、季節で時差が変わる都市ではまず夏時間かどうかを確認することが要点である。",
    "sources": [],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": []
   },
   "t050": {
    "title": "12月のニューヨークとの時差計算",
    "body": "12月に日本が正午のとき、ニューヨークの時刻は前日の午後10時である。ニューヨークは冬時間でUTC-5であり日本との時差は14時間のため、正午から14時間を引くと前日に遡る。\n\n夏時間ではUTC-4となり時差は13時間になる。日付が前日に変わるかどうかは時差と日本時刻の大小で決まるため、14時間差では午前中の日本時刻は前日の現地時刻に対応する。",
    "sources": [],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": []
   },
   "t051": {
    "title": "12月のパリとの時差計算",
    "body": "12月に日本が21時のとき、パリの時刻は13時である。パリは冬時間でUTC+1であり日本との時差は8時間のため、21時から8時間を引いた時刻が現地時刻となる。\n\n夏時間ではパリがUTC+2となり時差は7時間に縮まる。ロンドンとは標準時の基準が1時間異なるため、同じ欧州でもロンドンとパリで日本との時差が1時間ずれる点も押さえる。",
    "sources": [],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": []
   },
   "t052": {
    "title": "日付変更線を東へ越える場合",
    "body": "日付変更線を西から東へ越えるときは、日付を1日戻す。東半球から西半球へ進むと現地の日付が遅れる側に入るため、同じ日付をもう一度繰り返す形になる。\n\n逆に東から西へ越えるときは日付を1日進める。日付変更線はおおむね経度180度の線に沿っており、太平洋を横断する航空便の日付調整でこの扱いが問題となる。試験では周辺の数字や用語と組み合わせて問われることが多い。",
    "sources": [],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": []
   },
   "t053": {
@@ -1696,7 +1735,7 @@
      "url": "https://www.iata.org/en/publications/directories/code-search?airport.search=hnd"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-23",
    "history": []
   },
   "t054": {
