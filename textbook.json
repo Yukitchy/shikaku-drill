@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -26,7 +26,7 @@
      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0405_shinano/0405_shinano_00.html"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-24",
    "history": []
   },
   "g003": {
@@ -1755,20 +1755,25 @@
      "url": "https://www.gatwickairport.com/"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t055": {
    "title": "シャルル・ド・ゴール空港のコードCDG",
-   "body": "パリのシャルル・ド・ゴール空港のIATA空港コードはCDGである。パリの主要国際空港であり、空港名の頭文字ではなく固有のコードとして覚える必要がある。\n\nオルリー空港はORY、PARはパリの都市コードである。CDGとORYの使い分けはパリ到着便の旅程表で問われやすく、都市コードPARとの混同にも注意する。試験では周辺の数字や用語と組み合わせて問われることが多い。",
+   "body": "パリのシャルル・ド・ゴール空港のIATA空港コードはCDGである。パリの主要国際空港であり、コードCDGは空港名の由来であるシャルル・ド・ゴールの頭文字として覚えることができる。\n\nオルリー空港はORY、PARはパリの都市コードである。CDGとORYの使い分けはパリ到着便の旅程表で問われやすく、都市コードPARとの混同にも注意する。試験では周辺の数字や用語と組み合わせて問われることが多い。",
    "sources": [
     {
      "label": "Paris Aéroport 公式サイト",
      "url": "https://www.parisaeroport.fr/en"
     }
    ],
-   "checked": "2026-12-15",
-   "history": []
+   "checked": "2026-12-24",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "change": "CDGは頭文字ではないとする誤った説明を、シャルル・ド・ゴールの頭文字であるとする正しい説明に直した"
+    }
+   ]
   },
   "t056": {
    "title": "国際航空責任のモントリオール条約",
@@ -1783,7 +1788,7 @@
      "url": "https://www.mlit.go.jp/kisha/kisha03/12/120926_2_.html"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t057": {
@@ -1795,7 +1800,7 @@
      "url": "https://www.help.cbp.gov/s/article/Article-1437?language=en_US"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t058": {
@@ -1811,14 +1816,19 @@
      "url": "https://jp.usembassy.gov/ja/visas-ja/esta-information-ja/"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t059": {
    "title": "CIQにおけるQの指す検疫",
    "body": "空港でのCIQのうち、Qは検疫（Quarantine）を指す。感染症などの侵入を防ぐため、人や動植物の衛生状態を確認する手続きであり、空港や港で入国前に行われる。\n\nCは税関（Customs）、Iは出入国管理（Immigration）を指す。保安検査はCIQには含まれない別の手続きであり、3文字それぞれの対応を一組で覚えることが要点である。",
-   "sources": [],
-   "checked": "2026-12-15",
+   "sources": [
+    {
+     "label": "羽田空港公式サイト「Arrival Procedures」",
+     "url": "https://tokyo-haneda.com/en/flight/int/arr_step.html"
+    }
+   ],
+   "checked": "2026-12-24",
    "history": []
   },
   "t060": {
@@ -1830,7 +1840,7 @@
      "url": "https://www.mlit.go.jp/kisha/kisha06/12/121219_.html"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t061": {
@@ -1842,7 +1852,7 @@
      "url": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000014511int"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t062": {
@@ -1854,7 +1864,7 @@
      "url": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000014511int"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t063": {
@@ -1864,9 +1874,13 @@
     {
      "label": "EUR-Lex「Schedule for the summer-time period」",
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021XC0427(01)"
+    },
+    {
+     "label": "EUR-Lex「Directive 2000/84/EC」",
+     "url": "https://eur-lex.europa.eu/eli/dir/2000/84/oj"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t064": {
@@ -1878,7 +1892,7 @@
      "url": "https://www.nist.gov/pml/time-and-frequency-division/local-time-faqs"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t065": {
@@ -1890,7 +1904,7 @@
      "url": "https://whc.unesco.org/en/list/326/"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t066": {
@@ -1902,7 +1916,7 @@
      "url": "https://whc.unesco.org/en/list/274/"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   },
   "t067": {
@@ -1914,7 +1928,7 @@
      "url": "https://peo.gov.au/understand-our-parliament/parliament-house/canberra-from-above"
     }
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-24",
    "history": []
   }
  }
