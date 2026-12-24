@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -38,7 +38,7 @@
      "url": "https://www.env.go.jp/nature/nationalparks/list/minamialps/spot/"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g004": {
@@ -50,7 +50,7 @@
      "url": "https://laws.e-gov.go.jp/law/348AC1000000110"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g005": {
@@ -62,7 +62,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g006": {
@@ -78,7 +78,7 @@
      "url": "https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r07data/2025data/yougo.html"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g007": {
@@ -94,14 +94,19 @@
      "url": "https://ds.data.jma.go.jp/kaiyou/data/db/hakodate/knowledge/oyashio.html"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g008": {
    "title": "県名と異なる県庁所在地",
    "body": "正解は石川県である。石川県の県庁所在地は金沢市で、県名と市名が一致しない。県名がそのまま県庁所在地名になるとは限らない例として代表的である。\n\n福島県は福島市、長野県は長野市、広島県は広島市が県庁所在地で、いずれも県名と同名の市である。同名かどうかを市名で確認すると誤りを避けられる。金沢市のように県名と異なる例は他にもあるため、県庁所在地名を個別に確かめる習慣が有効だ。",
-   "sources": [],
-   "checked": "2026-12-16",
+   "sources": [
+    {
+     "label": "国立国会図書館 リサーチ・ナビ List of websites of Japanese local governments",
+     "url": "https://ndlsearch.ndl.go.jp/rnavi/politics/440739"
+    }
+   ],
+   "checked": "2026-12-25",
    "history": []
   },
   "g009": {
@@ -111,9 +116,13 @@
     {
      "label": "環境省 阿蘇くじゅう国立公園",
      "url": "https://www.env.go.jp/nature/nationalparks/list/aso-kuju/"
+    },
+    {
+     "label": "環境省 阿蘇くじゅう国立公園 阿蘇山上ビジターセンター",
+     "url": "https://www.env.go.jp/park/aso/data/mtasovc/aso-kuju.html"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g010": {
@@ -125,7 +134,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g011": {
@@ -141,7 +150,7 @@
      "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g012": {
@@ -153,7 +162,7 @@
      "url": "https://kanto.env.go.jp/blog/2018/01/post-461.html"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g013": {
@@ -169,7 +178,7 @@
      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0608_setagawa/0608_setagawa_00.html"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g014": {
@@ -181,7 +190,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g015": {
@@ -193,7 +202,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g016": {
@@ -205,7 +214,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-16",
+   "checked": "2026-12-25",
    "history": []
   },
   "g017": {
@@ -221,7 +230,7 @@
      "url": "https://www.pref.nara.lg.jp/narakikimanyo/2839.html"
     }
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-25",
    "history": []
   },
   "g018": {
