@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -447,7 +447,7 @@
      "url": "https://www.ndl.go.jp/constitution/etc/history.html"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g034": {
@@ -459,7 +459,7 @@
      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g035": {
@@ -471,7 +471,7 @@
      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g036": {
@@ -483,7 +483,7 @@
      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g037": {
@@ -495,7 +495,7 @@
      "url": "https://laws.e-gov.go.jp/law/321CONSTITUTION"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g038": {
@@ -507,7 +507,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g039": {
@@ -523,7 +523,7 @@
      "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/303/2"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g040": {
@@ -535,7 +535,7 @@
      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031881961"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g041": {
@@ -547,7 +547,7 @@
      "url": "https://webarchives.tnm.jp/imgsearch/show/C0015288"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g042": {
@@ -559,7 +559,7 @@
      "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g043": {
@@ -571,7 +571,7 @@
      "url": "https://www.isejingu.or.jp/first/beginner_sengu.html"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g044": {
@@ -581,9 +581,13 @@
     {
      "label": "京博連 京都の祭",
      "url": "https://kyoto-museums.city.kyoto.lg.jp/feature-column/fest/"
+    },
+    {
+     "label": "京都市 京都市のあらまし 京の三大祭と五山送り火",
+     "url": "https://www.city.kyoto.lg.jp/sogo/page/0000015635.html"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g045": {
@@ -595,7 +599,7 @@
      "url": "https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/about.html"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g046": {
@@ -611,7 +615,7 @@
      "url": "https://www.city.gero.lg.jp/site/kanko/1258.html"
     }
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-27",
    "history": []
   },
   "g047": {
@@ -629,9 +633,13 @@
     {
      "label": "経済産業省 METI Journal 輪島塗",
      "url": "https://journal.meti.go.jp/p/33461/"
+    },
+    {
+     "label": "伝統工芸 青山スクエア 輪島塗",
+     "url": "https://kougeihin.jp/en/info/20171228_wajima-2/"
     }
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-27",
    "history": []
   },
   "g048": {
