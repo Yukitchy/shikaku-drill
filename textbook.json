@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -1129,9 +1129,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
+    },
+    {
+     "label": "奈良県「営業保証金及び弁済業務保証金制度について」",
+     "url": "https://www.pref.nara.lg.jp/n109/55087.html"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t012": {
@@ -1145,9 +1149,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
+    },
+    {
+     "label": "e-Gov法令検索「旅行業法施行規則」",
+     "url": "https://laws.e-gov.go.jp/law/346M50000800061"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t013": {
@@ -1163,7 +1171,7 @@
      "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t014": {
@@ -1177,9 +1185,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
+    },
+    {
+     "label": "奈良県「営業保証金及び弁済業務保証金制度について」",
+     "url": "https://www.pref.nara.lg.jp/n109/55087.html"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t015": {
@@ -1195,7 +1207,7 @@
      "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t016": {
@@ -1209,9 +1221,13 @@
     {
      "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
+    },
+    {
+     "label": "奈良県「営業保証金及び弁済業務保証金制度について」",
+     "url": "https://www.pref.nara.lg.jp/n109/55087.html"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t017": {
@@ -1223,11 +1239,11 @@
      "url": "https://laws.e-gov.go.jp/law/327AC0000000239"
     },
     {
-     "label": "e-Gov法令検索「旅行業法」第14条",
+     "label": "e-Gov法令検索「旅行業法」",
      "url": "https://laws.e-gov.go.jp/law/327AC0100000239"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t018": {
@@ -1239,11 +1255,11 @@
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
     },
     {
-     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」第8条",
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」",
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t019": {
@@ -1255,11 +1271,11 @@
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
     },
     {
-     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」別表第一",
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」",
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t020": {
@@ -1271,11 +1287,11 @@
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
     },
     {
-     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」別表第一",
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」",
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t021": {
@@ -1287,11 +1303,11 @@
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
     },
     {
-     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」別表第一",
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」",
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": []
   },
   "t022": {
@@ -1299,11 +1315,11 @@
    "body": "募集型企画旅行で運送や宿泊の運賃・料金の改訂により旅行代金を増額する場合、その通知は旅行開始日の前日から起算してさかのぼって15日目に当たる日より前に行わなければならない。\n\n旅行代金が増額されたときは、旅行者は旅行開始前に取消料を支払うことなく契約を解除できる。減額の場合は事情が異なり、増額にだけ通知期限の制約がある点が問われやすい。",
    "sources": [
     {
-     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」第14条第2項・第16条第2項第2号",
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」",
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-21",
@@ -1320,11 +1336,11 @@
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
     },
     {
-     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」第17条第3項",
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」",
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-12",
@@ -1337,7 +1353,7 @@
    "body": "海外の募集型企画旅行で最少催行人員に達せず旅行を中止する場合、ピーク時以外は旅行開始日の前日から起算してさかのぼって23日目に当たる日より前に旅行者に通知しなければならない。\n\nピーク時に開始する旅行では33日目に当たる日より前とさらに早くなる。国内旅行の13日目に当たる日より前より海外が長いのは、渡航準備に時間を要することと対応しており、国内と海外の数字の入れ替えに注意する。",
    "sources": [
     {
-     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」第17条第3項",
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」",
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     },
     {
@@ -1345,7 +1361,7 @@
      "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/ryokogyoho/ho_shorei.html"
     }
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-30",
    "history": [
     {
      "date": "2026-12-21",
@@ -1362,15 +1378,15 @@
      "url": "https://www.znk.or.jp/uploads/media/association/1774921474048_%E6%A8%99%E6%BA%96%E6%97%85%E8%A1%8C%E6%A5%AD%E7%B4%84%E6%AC%BE%EF%BC%88%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A64%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%89%E9%81%A9%E7%94%A8%EF%BC%89.pdf"
     },
     {
-     "label": "観光庁「旅行業法及び省令等」標準旅行業約款（令和8年3月9日改正反映）",
+     "label": "観光庁「旅行業法及び省令等」",
      "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/ryokogyoho/ho_shorei.html"
     },
     {
-     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」別紙特別補償規程第6条・第7条",
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」",
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-30",
    "history": []
   },
   "t026": {
