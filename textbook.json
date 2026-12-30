@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
    "body": "正解は琵琶湖である。滋賀県にあり、国土地理院の湖沼一覧で面積が最大級に位置づけられる湖で、近畿の水源として淀川水系につながる点も重要である。\n\n霞ヶ浦は関東を代表する大きな湖だが琵琶湖より小さい。サロマ湖は汽水湖、猪苗代湖は福島県の湖であり、面積の最大を問う場合は琵琶湖と結び付けて覚える。所在地である滋賀県と、水系のつながりも併せて確認されることが多い。",
    "sources": [
     {
-     "label": "国土地理院 調査実施湖沼一覧",
+     "label": "国土地理院「調査実施湖沼一覧」",
      "url": "https://www.gsi.go.jp/kankyochiri/koshouchousa-list.html"
     },
     {
@@ -14,7 +14,7 @@
      "url": "https://www.pref.shiga.lg.jp/de51/2878.html"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-31",
    "history": []
   },
   "g002": {
@@ -1402,11 +1402,11 @@
      "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/ryokogyoho/ho_shorei.html"
     },
     {
-     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」別紙特別補償規程第19条第3項",
+     "label": "観光庁「標準旅行業約款（令和8年3月9日改正反映）」別紙特別補償規程第18条・第19条第3項",
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": []
   },
   "t027": {
@@ -1426,7 +1426,7 @@
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": [
     {
      "date": "2026-12-13",
@@ -1451,7 +1451,7 @@
      "url": "https://www.mlit.go.jp/kankocho/content/810001369.pdf"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": []
   },
   "t029": {
@@ -1461,9 +1461,13 @@
     {
      "label": "観光庁「宿泊料金・宿泊約款の届出」",
      "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/kokusaikankohotel/ryokin_yakkan.html"
+    },
+    {
+     "label": "観光庁「モデル宿泊約款（令和5年12月13日最終改正）」第3条",
+     "url": "https://www.mlit.go.jp/kankocho/content/001747987.pdf"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": []
   },
   "t030": {
@@ -1477,9 +1481,13 @@
     {
      "label": "モデル宿泊約款（令和6年3月1日改正）第15条",
      "url": "https://tokiichiyu.com/wp-content/uploads/2025/09/yakkan.pdf"
+    },
+    {
+     "label": "観光庁「モデル宿泊約款（令和5年12月13日最終改正）」第15条",
+     "url": "https://www.mlit.go.jp/kankocho/content/001747987.pdf"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": [
     {
      "date": "2026-12-22",
@@ -1494,9 +1502,13 @@
     {
      "label": "観光庁「モデル宿泊約款新旧対照表（抄）」第5条",
      "url": "https://www.mlit.go.jp/kankocho/content/810001800.pdf"
+    },
+    {
+     "label": "観光庁「モデル宿泊約款（令和5年12月13日最終改正）」第5条",
+     "url": "https://www.mlit.go.jp/kankocho/content/001747987.pdf"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": [
     {
      "date": "2026-12-22",
@@ -1519,9 +1531,17 @@
     {
      "label": "JR東海「乗車券の有効期間」旅客営業規則第154条",
      "url": "https://railway.jr-central.co.jp/ticket-rule/rule04.html"
+    },
+    {
+     "label": "JR東日本「旅客営業規則」第154条・乗車券の有効期間",
+     "url": "https://www.jreast.co.jp/ryokaku/02_hen/04_syo/02_setsu/index.html"
+    },
+    {
+     "label": "JR東日本「乗車券の有効期間」",
+     "url": "https://www.jreast.co.jp/kippu/04.html"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": []
   },
   "t033": {
@@ -1543,9 +1563,13 @@
     {
      "label": "JR北海道「往復乗車券及び連続乗車券の発売終了日等について」",
      "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20251008_KO_renzoku.pdf"
+    },
+    {
+     "label": "JR東日本「往復乗車券及び連続乗車券の発売終了日等について」",
+     "url": "https://www.jreast.co.jp/press/2025/20251008_ho02.pdf"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": [
     {
      "date": "2026-12-13",
@@ -1564,9 +1588,13 @@
     {
      "label": "JR東海「乗車券の有効期間・途中下車」旅客営業規則第154条・第156条",
      "url": "https://railway.jr-central.co.jp/ticket-rule/rule04.html"
+    },
+    {
+     "label": "JR東日本「途中下車」",
+     "url": "https://www.jreast.co.jp/kippu/05.html"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": []
   },
   "t035": {
@@ -1582,7 +1610,7 @@
      "url": "https://railway.jr-central.co.jp/ticket-rule/rule06.html"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": []
   },
   "t036": {
@@ -1598,7 +1626,7 @@
      "url": "https://railway.jr-central.co.jp/ticket-rule/rule06.html"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": []
   },
   "t037": {
@@ -1610,7 +1638,7 @@
      "url": "https://wwwtb.mlit.go.jp/kanto/press/date/j1_p230825.html"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": []
   },
   "t038": {
@@ -1622,7 +1650,7 @@
      "url": "https://wwwtb.mlit.go.jp/kanto/press/date/j1_p230825.html"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": [
     {
      "date": "2026-12-22",
@@ -1639,11 +1667,15 @@
      "url": "https://support-faq.westjr.co.jp/westjr/faq/show/1001?site_domain=default"
     },
     {
-     "label": "JR東海「乗車券の有効期間・途中下車」旅客営業規則第154条・第156条",
+     "label": "JR東海「乗車券の有効期間・途中下車」",
      "url": "https://railway.jr-central.co.jp/ticket-rule/rule04.html"
+    },
+    {
+     "label": "JR東日本「旅客営業規則」第154条・第156条",
+     "url": "https://www.jreast.co.jp/ryokaku/02_hen/04_syo/02_setsu/index.html"
     }
    ],
-   "checked": "2026-12-22",
+   "checked": "2026-12-31",
    "history": []
   },
   "t040": {
