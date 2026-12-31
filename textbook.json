@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -26,7 +26,7 @@
      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0405_shinano/0405_shinano_00.html"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "history": []
   },
   "g003": {
@@ -1687,7 +1687,7 @@
      "url": "https://www.env.go.jp/park/towada/intro/"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t041": {
@@ -1703,7 +1703,7 @@
      "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t042": {
@@ -1715,7 +1715,7 @@
      "url": "https://www.mlit.go.jp/tagengo-db/R1-02511.html"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t043": {
@@ -1727,7 +1727,7 @@
      "url": "https://online.bunka.go.jp/db/heritages/detail/139487"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t044": {
@@ -1747,7 +1747,7 @@
      "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_002.html"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t045": {
@@ -1767,7 +1767,7 @@
      "url": "https://kunishitei.bunka.go.jp/heritage/detail/901/4"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t046": {
@@ -1779,7 +1779,7 @@
      "url": "https://www.city.kumamoto.jp/kiji00361088/3_61088_423389_up_l146md4o.pdf"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t047": {
@@ -1791,7 +1791,7 @@
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/004/820/noyagiplan.pdf"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": [
     {
      "date": "2026-12-14",
@@ -1808,35 +1808,35 @@
      "url": "https://www.city.semboku.akita.jp/sightseeing/spot/07_matinami.html"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t049": {
    "title": "12月のロンドンとの時差計算",
    "body": "12月に日本が正午のとき、ロンドンの時刻は午前3時である。日本はUTC+9であり、12月のロンドンは冬時間でUTC+0のため時差は9時間となり、正午から9時間を引いた時刻になる。\n\n夏時間の時期はロンドンがUTC+1となり時差は8時間に縮まる。12月という条件が冬時間を示すため、季節で時差が変わる都市ではまず夏時間かどうかを確認することが要点である。",
    "sources": [],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t050": {
    "title": "12月のニューヨークとの時差計算",
    "body": "12月に日本が正午のとき、ニューヨークの時刻は前日の午後10時である。ニューヨークは冬時間でUTC-5であり日本との時差は14時間のため、正午から14時間を引くと前日に遡る。\n\n夏時間ではUTC-4となり時差は13時間になる。日付が前日に変わるかどうかは時差と日本時刻の大小で決まるため、14時間差では午前中の日本時刻は前日の現地時刻に対応する。",
    "sources": [],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t051": {
    "title": "12月のパリとの時差計算",
    "body": "12月に日本が21時のとき、パリの時刻は13時である。パリは冬時間でUTC+1であり日本との時差は8時間のため、21時から8時間を引いた時刻が現地時刻となる。\n\n夏時間ではパリがUTC+2となり時差は7時間に縮まる。ロンドンとは標準時の基準が1時間異なるため、同じ欧州でもロンドンとパリで日本との時差が1時間ずれる点も押さえる。",
    "sources": [],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t052": {
    "title": "日付変更線を東へ越える場合",
    "body": "日付変更線を西から東へ越えるときは、日付を1日戻す。東半球から西半球へ進むと現地の日付が遅れる側に入るため、同じ日付をもう一度繰り返す形になる。\n\n逆に東から西へ越えるときは日付を1日進める。日付変更線はおおむね経度180度の線に沿っており、太平洋を横断する航空便の日付調整でこの扱いが問題となる。試験では周辺の数字や用語と組み合わせて問われることが多い。",
    "sources": [],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t053": {
@@ -1848,7 +1848,7 @@
      "url": "https://www.iata.org/en/publications/directories/code-search?airport.search=hnd"
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "history": []
   },
   "t054": {
