@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": {
   "g001": {
    "title": "日本最大の湖 琵琶湖",
@@ -34,11 +34,15 @@
    "body": "正解は北岳である。山梨県の赤石山脈にあり、富士山に次ぐ高さの山として知られる。南アルプスの最高峰であり、標高の高さと山脈の位置を合わせて押さえる山だ。\n\n奥穂高岳と槍ヶ岳は北アルプスの名峰であり、御嶽山は独立峰の火山である。第2位を問う場合は北岳であり、北アルプスの山々と取り違えないことが大切だ。富士山の次位という順位と、南アルプスの最高峰という位置づけの両方で出題される。",
    "sources": [
     {
-     "label": "環境省 南アルプス国立公園 見どころ・施設 北岳",
+     "label": "環境省 南アルプス国立公園 見どころ・施設",
      "url": "https://www.env.go.jp/nature/nationalparks/list/minamialps/spot/"
+    },
+    {
+     "label": "国土地理院「日本の主な山岳標高（1003山）」",
+     "url": "https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html"
     }
    ],
-   "checked": "2026-12-25",
+   "checked": "2027-01-02",
    "history": []
   },
   "g004": {
@@ -1868,7 +1872,7 @@
      "url": "https://www.gatwickairport.com/"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t055": {
@@ -1880,7 +1884,7 @@
      "url": "https://www.parisaeroport.fr/en"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": [
     {
      "date": "2026-12-24",
@@ -1901,7 +1905,7 @@
      "url": "https://www.mlit.go.jp/kisha/kisha03/12/120926_2_.html"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t057": {
@@ -1913,7 +1917,7 @@
      "url": "https://www.help.cbp.gov/s/article/Article-1437?language=en_US"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t058": {
@@ -1929,7 +1933,7 @@
      "url": "https://jp.usembassy.gov/ja/visas-ja/esta-information-ja/"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t059": {
@@ -1939,9 +1943,13 @@
     {
      "label": "羽田空港公式サイト「Arrival Procedures」",
      "url": "https://tokyo-haneda.com/en/flight/int/arr_step.html"
+    },
+    {
+     "label": "関西国際空港「CIQ PR Room」",
+     "url": "https://www.kansai-airport.or.jp/en/service/other/02.html"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t060": {
@@ -1953,7 +1961,7 @@
      "url": "https://www.mlit.go.jp/kisha/kisha06/12/121219_.html"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t061": {
@@ -1965,7 +1973,7 @@
      "url": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000014511int"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t062": {
@@ -1977,7 +1985,7 @@
      "url": "https://faq-jp.jal.co.jp/en/s/article/jdsp000000R0000000014511int"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t063": {
@@ -1993,7 +2001,7 @@
      "url": "https://eur-lex.europa.eu/eli/dir/2000/84/oj"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t064": {
@@ -2005,7 +2013,7 @@
      "url": "https://www.nist.gov/pml/time-and-frequency-division/local-time-faqs"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t065": {
@@ -2017,7 +2025,7 @@
      "url": "https://whc.unesco.org/en/list/326/"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t066": {
@@ -2029,7 +2037,7 @@
      "url": "https://whc.unesco.org/en/list/274/"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   },
   "t067": {
@@ -2041,7 +2049,7 @@
      "url": "https://peo.gov.au/understand-our-parliament/parliament-house/canberra-from-above"
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2027-01-02",
    "history": []
   }
  }
